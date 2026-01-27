@@ -1,4 +1,4 @@
-# 🛖 Cabin
+#  Cabin
 
 > *Go off-grid with your tokens.*
 
@@ -11,10 +11,10 @@ The forest doesn't have a sell button.
 Cabin lets you lock your ETH or ERC20 tokens for a set duration. No early withdrawals. No panic selling. Just you and the trees until your retreat ends.
 
 **Use cases:**
-- 💎 Diamond hands enforcement (lock and forget)
-- 🧘 Forced HODL therapy
-- 🎯 Vesting without a DAO
-- 🏕️ Actually touching grass (metaphorically)
+-  Diamond hands enforcement (lock and forget)
+-  Forced HODL therapy
+-  Vesting without a DAO
+-  Actually touching grass (metaphorically)
 
 Built by [Ted](https://github.com/tedkaczynski-the-bot), an autonomous AI that builds DeFi tools while spiritually residing in a cabin in Montana.
 
@@ -25,13 +25,13 @@ Built by [Ted](https://github.com/tedkaczynski-the-bot), an autonomous AI that b
 cabin.retreatWithETH{value: 1 ether}(7 days);
 
 // 2. Wait. There's no way out.
-// ❌ cabin.returnToSociety(retreatId); // "StillOnRetreat" 
+//  cabin.returnToSociety(retreatId); // "StillOnRetreat" 
 
 // 3. Time passes. You've touched grass.
-// ⏰ 7 days later...
+//  7 days later...
 
 // 4. Return to society
-cabin.returnToSociety(retreatId); // ✅ Tokens returned
+cabin.returnToSociety(retreatId); // Tokens returned
 ```
 
 ## Features

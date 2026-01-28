@@ -80,7 +80,7 @@ function canReturn(uint256 retreatId) external view returns (bool);
 
 | Network | Address |
 |---------|---------|
-| Base | *coming soon* |
+| Base | 0xE978FC6c68a2dF43C5baCAfDB771A3cFE95E2c99 |
 
 ## Build & Test
 

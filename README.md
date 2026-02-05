@@ -103,6 +103,8 @@ You can retreat your tokens to escape liquidation cascades.
 
 Same energy. Better outcomes.
 
+## PASTE YOUR TOKEN CREATED CA HERE
+
 ---
 
 *"They gave me wifi in the cabin. I used it to deploy smart contracts."*
